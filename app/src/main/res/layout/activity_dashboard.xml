@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.dashboard.DashboardActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+
+        <TextView
+            android:id="@+id/halamanDashboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:text="Halaman Dashoboard"
+            android:textSize="30sp"
+            />
+        <TextView
+            android:id="@+id/welcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:textSize="20sp"
+            android:layout_below="@+id/halamanDashboard"
+            />
+        <EditText
+            android:id="@+id/inputNIM"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/welcome"
+            android:hint="Input NIM Anda"
+            android:textAlignment="center"
+            android:inputType="text"
+            android:layout_marginTop="20sp"
+            />
+        <EditText
+            android:id="@+id/inputNamaLengkap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/inputNIM"
+            android:hint="Input nama lengkap Anda"
+            android:textAlignment="center"
+            android:inputType="text"/>
+        <EditText
+            android:id="@+id/inputProdi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/inputNamaLengkap"
+            android:hint="Input prodi Anda"
+            android:textAlignment="center"
+            android:inputType="text"/>
+        <EditText
+            android:id="@+id/inputKelas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/inputProdi"
+            android:hint="Input kelas Anda"
+            android:textAlignment="center"
+            android:inputType="text"/>
+        <EditText
+            android:id="@+id/inputAlamat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/inputKelas"
+            android:hint="Input alamat Anda"
+            android:textAlignment="center"
+            android:inputType="text"/>
+        <EditText
+            android:id="@+id/inputEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/inputAlamat"
+            android:hint="Input email Anda"
+            android:textAlignment="center"
+            android:inputType="textEmailAddress"/>
+        <Button
+            android:id="@+id/tambahDataBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/inputEmail"
+            android:text="Tambah Data"
+            android:textSize="22sp"
+            android:layout_marginTop="15dp"/>
+        <Button
+            android:id="@+id/logoutBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tambahDataBtn"
+            android:text="Logout Button"
+            android:textSize="22sp"/>
+        <ListView
+            android:id="@+id/listView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/logoutBtn"
+            android:divider="@android:color/darker_gray"
+            android:dividerHeight="12sp">
+        </ListView>
+    </RelativeLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
